@@ -111,10 +111,13 @@ dependencies at all.
 
 ## Design notes
 
-Warm paper background, ink text, one burnt-orange accent, serif display type
-for numbers and headlines. Mobile-first: the sidebar becomes a top bar with a
-scrollable nav, stat cards go two-up, and every list row stacks instead of
-hiding columns. No gradients, no glassmorphism, no stock dashboard template.
+Risograph print-shop zine: fluorescent pink paper, federal-blue ink, riso
+pink/green spot inks overprinting with multiply, halftone dots, Dela Gothic
+One poster type with misregistration ghosts, Courier Prime typewriter labels
+and hard offset shadows — one print identity across landing, login and app.
+Mobile-first: the sidebar becomes a top bar with a scrollable nav, stat cards
+go two-up, and every list row stacks instead of hiding columns. No gradients,
+no glassmorphism, no stock dashboard template.
 
 ## Attribution
 
